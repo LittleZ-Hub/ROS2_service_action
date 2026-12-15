@@ -1,0 +1,9 @@
+# Goal：目标距离，单位：米
+float64 target_distance
+---
+# Result：任务结束后的最终距离与说明
+float64 final_distance
+string message
+---
+# Feedback：执行过程中的当前距离
+float64 current_distance
