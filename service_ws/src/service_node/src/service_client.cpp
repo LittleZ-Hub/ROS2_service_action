@@ -74,3 +74,5 @@ int main(int argc, char ** argv)
   rclcpp::shutdown();
   return 0;
 }
+
+// Git 练习：观察工作区和暂存区
